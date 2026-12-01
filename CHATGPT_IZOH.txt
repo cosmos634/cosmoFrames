@@ -1,0 +1,9 @@
+cosmoFrames — loyiha izohi
+
+Ushbu fayl ChatGPT yordamida, repository egasining so‘roviga binoan yaratildi.
+
+Repository: https://github.com/cosmos634/cosmoFrames
+
+Maqsad: loyiha haqida qisqa izoh qoldirish va GitHub orqali fayl yaratish imkoniyatini sinab ko‘rish.
+
+Eslatma: bu fayl loyiha kodiga o‘zgartirish kiritmaydi.
